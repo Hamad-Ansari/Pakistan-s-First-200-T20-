@@ -41,4 +41,4 @@ This project explores questions such as:
 ## 🚀 How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/your-repo-name.git
+   git clonehttps://github.com/Hamad-Ansari/Pakistan-s-First-200-T20-
